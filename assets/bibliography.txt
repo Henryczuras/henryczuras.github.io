@@ -1,3 +1,21 @@
-Smith, J. (2020). Advances in AI Research. Journal of Computer Science, 12(3), 45-67. https://doi.org/10.1234/jcs.2020.45
-Doe, A. (2019). Machine Learning Applications. Springer. https://springer.com/ml-applications
-Brown, K. (2018). Neural Networks Explained. MIT Press.
+Anders, A. (2016). Team Communication Platforms and Emergent Social Collaboration Practices. International Journal of Business Communication, 53(2), 224-261. https://doi-org.ez.statsbiblioteket.dk/10.1177/2329488415627273 (Original work published 2016)
+Holste, A., & Agnetta, M. (2025). Introduction to the special issue: The AI-based translation industry. Lebende Sprachen, 70(1), 1-10.
+John Benjamins Publishing Company (n.d.) Handbook of Translation Online - Computer aided Translation https://benjamins.com/online/hts/articles/comp2?srsltid=AfmBOorbXYE_pdO0fZ8UMLsJo4vyzKX5HAQLeW5K1PUVOLtXf7KDU8Dq
+Kirov, V., & Malamin, B. (2022). Are Translators Afraid of Artificial Intelligence? Societies, 12(2), 70. https://doi.org/10.3390/soc12020070
+Lionbridge. (2025, November 25). AI translation services. https://www.lionbridge.com/ai-translation-services/
+Melati, R. (2025). Analysis of The Advantages of Microsoft Teams as A Corporate Communication Tool in Supporting Employee Performance. Eduvest-Journal of Universal Studies, 5(3), 2893-2899.
+Microsoft Support. (n.d.) Interpreter in Microsoft Teams meetings. https://support.microsoft.com/en-us/office/interpreter-in-microsoft-teams-meetings-c7efe2bb-535d-42ab-a5c4-d2d91619b46d
+Microsoft Copilot. (n.d.). What is a copilot and how does it work? | https://www.microsoft.com/en-us/microsoft-copilot/copilot-101/what-is-copilot
+Nurlaila, N. F. (2024) ENORMOUS CHANGE OF TECHNOLOGY: WILL AI REPLACE TRANSLATORS JOB?. in THE PRACTICE OF COEXISTENCE IN LANGUAGE, LITERATURE & LANGUAGE TEACHING, 217-226.
+Rothwell, A., Moorkens, J., Fernández-Parra, M., Drugan, J., & Austermuehl, F. (2023). Translation tools and technologies. Routledge.
+Rozbicki, M. J. (2015). Introduction: Intercultural Studies: The Methodological Contours of an Emerging Discipline. In Perspectives on interculturality: The construction of meaning in relationships of difference (pp. 1-23). New York: Palgrave Macmillan US.
+Biehl, M. (2015). API architecture (Vol. 2). API-University Press.
+DeepL. (n.d.) The DeepL API for translation and writing improvement at scale.  https://www.deepl.com/en/products/api, retrieved December 13, 2025
+Plenter, J. I. (2023). Advantages and pitfalls of machine translation for party research: the translation of party manifestos of European parties using DeepL. Frontiers in Political Science, 5, 1268320
+Poibeau, T. (2017). Machine translation. MIT Press.
+RWS(a). (n.d.). API concepts overview — Trados Studio API documentation. RWS Developers. Retrieved December 13, 2025, from https://developers.rws.com/studio-api-docs/apiconcepts/overview.html
+RWS(b) (n.d.). What is machine translation? https://www.trados.com/learning/topic/machine-translation/
+Soellner, B.. (2025, December 5). Real-Time Translation API: Building scalable language Solutions. Translated. https://translated.com/resources/real-time-translation-api-building-scalable-language-solutions
+Trados Studio (n.d.). Next-generation AI-powered translation productivity - RWS. https://www.trados.com/product/studio/
+Wordsprime. (2025, October 17). Everything You Need to Know About Translation APIs: Human & Machine Translation Solutions. Wordsprime. https://wordsprime.com/everything-you-need-to-know-about-translation-apis-human-machine-translation-solutions/
+Tutorial for PDF embedding: https://mozilla.github.io/pdf.js/examples/

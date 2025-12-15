@@ -1,5 +1,8 @@
 import * as pdfjsLib from "../build/pdf.mjs";
 
+// Based on a tutorial https://mozilla.github.io/pdf.js/examples/
+
+
 // If undefined use mock
 const path_to_pdf = document.getElementById("pdf-canvas").getAttribute("data-bibfile") || "../assets/mock.pdf";
 

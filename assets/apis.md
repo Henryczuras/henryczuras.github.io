@@ -1,15 +1,34 @@
-# APIs
+# What are APIs?
+An API (Application Programming Interface) is a simple, clear interface that allows different software systems to connect and communicate with each other, integrate with or access the functionality of another software system. It operates behind the scenes without a user interface and enables machine-to-machine communication across different devices and services (Biehl, 2015: 1-2). In short, APIs make it possible for businesses, products, services, and smart devices - many of which are already connected to the internet - to exchange data and functionality efficiently through web-based technologies (applicable for web-based APIs, there are also non-web APIs but they are not the concern of this paper.). This means that not everything has to be built from scratch, which is a great advantage in today’s highly digitalized and automated world.
 
-Welcome to the **mock Markdown file**. This is a sample to test rendering and styling.
+# APIs in Translation
+In the field of translations, APIs play a significant role. Translation APIs allow developers, businesses and individuals to incorporate machine translation into their systems - websites, mobile apps, customer service interfaces, etc. Instead of manually translating content, users can send text directly through an API and receive a translated version instantly (Soellner, 2025). Translation APIs can, for example, be used to automatically translate website content into multiple languages to allow clients from different linguistic backgrounds access to the content - improving not only the client pool, but also their satisfaction (Wordsprime, 2025). 
+However useful translation APIs may be, they still rely on machine translation, which can involve a lot of inaccuracies if used without human involvement. At the moment, computers have difficulties analyzing natural languages, because “at the heart of natural language lies vagueness and ambiguity” (Poibeau, 2017: 18). A lot of what we say and write is based on a certain context, that isn’t usually explicitly stated (if stated at all). A human brain is “able to interpret [...] perceptions in accordance with predefined schemas” (Poibeau, 2017: 20) and therefore has a clear advantage over computers in identifying context clues and hidden references or nuance. A human brain is incredibly complex, and involves a “dynamic co-construction of interpretation that is absolutely natural and unconscious” (Poibeau, 2017: 20).  Which is why, in a lot of cases, machine translation is checked, approved, and/or subject to post-editing by a human translator to ensure accuracy and clarity.
 
----
+# DeepL API
+An example of a widely used translation API is DeepL API, which offers solutions for both translation (DeepL API for Translate) and writing improvement (DeepL API for Write) for businesses. DeepL API for Translate offers an “industry leading translation technology [...] powered by in-house LLMs” (DeepL, n.d.) that can be integrated into existing system and apps, translation of websites and internal applications in over 100 languages, customizable glossaries and styling rules, and different format file translations with design and formatting preservation. They market their “developer-friendly implementation”, consistency, scalability, and compliance with various security certifications (DeepL, n.d.). A solution like this can be very inviting for big, multinational companies, where every document, procedure, and website have to be translated, as it allows texts to be translated instantly as they are created or updated. At the same time, the availability of customizable glossaries and style guides can improve consistency, which is crucial with, for example, technical terminology, but even with a comprehensive termbase, machine translation is, at the moment, not good enough for professional use, and “human translations still marks the gold standard” (Plenter, 2023: 3)
 
-## 📋 Features
-- Easy to use
-- Lightweight
-- Written in pure Markdown
-- Supports **bold**, *italic*, and `inline code`
+# Trados Studio
+Professional translators and translation agencies often rely on digital tools such as CAT (Computer-Assisted Translation) software to facilitate the translation process and improve consistency, as these tools often have integrated translation memories and customizable glossaries. These CAT tools, like other software, also use APIs. For example, Trados Studio lists 8 APIs that they have integrated in their software: Core, which provides a base plug-in framework and extensions used by other APIs, File Type Support Framework that lets you add support for new file types, Project Automation for custom translation workflows, Translation Memory that allows integration of a custom TM in lieu of the built in one, Integration that enables extension or customization of user interface, Verification, that allows creation of custom quality checks or verifications, Batch Tasks for task customization, and Terminology Provider that enables integration of custom terminology management systems (RWS, n.d.(a)). Trados Studios is also powered by AI, however, it is important to mention that it is designed for “language professionals” (Trados Studio, n.d.) who know how to work with machine translation, and use it as a helpful tool, rather than a total replacement of human work.
 
----
+# Conclusion
+APIs are widely used in the translation field in many different ways, whether it is by facilitating functioning of a translation software for professional translators, or providing translation APIs designed for businesses with multilingual workers or clients who need instant translation in many languages - whether it is company websites or some internal documentation. Machine translation is one of the earliest examples of AI (RWS, n.d. (b)) and it has come a very long way in terms of development. However, it is not a universal translation solution. It is important to remember that machine translation is a supportive tool, and that it has to be used as one. 
 
-## Sth else
+# Sources:
+Biehl, M. (2015). API architecture (Vol. 2). API-University Press.
+
+DeepL. (n.d.) The DeepL API for translation and writing improvement at scale.  https://www.deepl.com/en/products/api, retrieved December 13, 2025
+
+Plenter, J. I. (2023). Advantages and pitfalls of machine translation for party research: the translation of party manifestos of European parties using DeepL. Frontiers in Political Science, 5, 1268320
+
+Poibeau, T. (2017). Machine translation. MIT Press.
+
+RWS(a). (n.d.). API concepts overview — Trados Studio API documentation. RWS Developers. Retrieved December 13, 2025, from https://developers.rws.com/studio-api-docs/apiconcepts/overview.html
+
+RWS(b) (n.d.). What is machine translation? https://www.trados.com/learning/topic/machine-translation/
+
+Soellner, B.. (2025, December 5). Real-Time Translation API: Building scalable language Solutions. Translated. https://translated.com/resources/real-time-translation-api-building-scalable-language-solutions
+
+Trados Studio (n.d.). Next-generation AI-powered translation productivity - RWS. https://www.trados.com/product/studio/
+
+Wordsprime. (2025, October 17). Everything You Need to Know About Translation APIs: Human & Machine Translation Solutions. Wordsprime. https://wordsprime.com/everything-you-need-to-know-about-translation-apis-human-machine-translation-solutions/
