@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Field of Study</title>
+    <link rel="stylesheet" href="../assets/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/github-markdown-css/github-markdown.min.css"
+    />
+  </head>
+  <body>
+    <!-- Topbar -->
+    <div class="topbar">
+      <button class="hamburger" id="hamburger">&#9776;</button>
+      <h1 class="site-title">Karolina Krol</h1>
+    </div>
+
+    <!-- Navbar -->
+    <div class="navbar" id="navbar">
+      <a href="../index.html">Home</a>
+      <a href="about_me.html">About me</a>
+      <a href="#">My field of study</a>
+      <a href="apis.html">APIs</a>
+      <a href="bibliography.html">Bibliography</a>
+      <a href="cat_site.html">Cats - exquisite API</a>
+    </div>
+
+    <div class="content" id="content">
+      <h2 class="title"><strong>My Field of Study</strong></h2>
+      <section>
+        <h3>Markdown (GitHub styles)</h3>
+        <div id="markdown" class="markdown-body"></div>
+      </section>
+      <section>
+        <h3>PDF viewer</h3>
+        <canvas id="pdf-canvas" data-bibfile="../assets/pdf_field_of_study.pdf"></canvas>
+        <div class="pagination">
+          <div class="button-group" id="button-container"></div>
+          <span
+            >Page: <span id="page-num"></span> / <span id="page-count"></span
+          ></span>
+        </div>
+      </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script>
+      fetch("../assets/field_of_study.md")
+        .then((response) => response.text())
+        .then((text) => {
+          document.getElementById("markdown").innerHTML = marked.parse(text);
+        });
+    </script>
+
+    <script src="../scripts/app.js"></script>
+    <script src="../scripts/pdf.js" type="module"></script>
+  </body>
+</html>
